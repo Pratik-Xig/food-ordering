@@ -1,0 +1,223 @@
+{
+  "restaurants": [
+    {
+      "id": "201",
+      "name": "La Pino'z Pizza",
+      "avgRating": 4.2,
+      "cuisines": [
+        "Pizzas",
+        "Italian",
+        "Pastas",
+        "Mexican",
+        "Desserts",
+        "Beverages",
+        "Snacks",
+        "Combos",
+        "Fast Food"
+      ],
+      "deliveryTime": "22 minutes"
+    },
+    {
+      "id": "202",
+      "name": "Domino's Pizza",
+      "avgRating": 4.0,
+      "cuisines": ["Pizzas", "Italian", "Pastas", "Desserts"],
+      "deliveryTime": "30 minutes"
+    },
+    {
+      "id": "203",
+      "name": "Burger King",
+      "avgRating": 4.4,
+      "cuisines": ["Burgers", "American"],
+      "deliveryTime": "26 minutes"
+    },
+    {
+      "id": "204",
+      "name": "Subway",
+      "avgRating": 4.2,
+      "cuisines": ["Sandwich", "Salads", "Wrap", "Healthy Food"],
+      "deliveryTime": "13 minutes"
+    },
+    {
+      "id": "205",
+      "name": "Pizza Hut",
+      "avgRating": 4.2,
+      "cuisines": ["Pizzas"],
+      "deliveryTime": "24 minutes"
+    },
+    {
+      "id": "206",
+      "name": "KFC",
+      "avgRating": 4.3,
+      "cuisines": ["Burgers", "Fast Food", "Rolls & Wraps"],
+      "deliveryTime": "29 minutes"
+    },
+    {
+      "id": "207",
+      "name": "McDonald's",
+      "avgRating": 4.4,
+      "cuisines": ["American"],
+      "deliveryTime": "29 minutes"
+    },
+    {
+      "id": "208",
+      "name": "Sandburgs",
+      "avgRating": 4.6,
+      "cuisines": ["Burgers", "American", "Salads"],
+      "deliveryTime": "19 minutes"
+    },
+    {
+      "id": "209",
+      "name": "Faasos - Wraps, Rolls & Shawarma",
+      "avgRating": 4.4,
+      "cuisines": [
+        "Kebabs",
+        "Fast Food",
+        "Snacks",
+        "American",
+        "Healthy Food",
+        "Desserts",
+        "Beverages"
+      ],
+      "deliveryTime": "25 minutes"
+    },
+    {
+      "id": "210",
+      "name": "The Belgian Waffle Co.",
+      "avgRating": 4.7,
+      "cuisines": ["Waffle", "Desserts", "Ice Cream", "Beverages"],
+      "deliveryTime": "27 minutes"
+    },
+    {
+      "id": "211",
+      "name": "Olio - The Wood Fired Pizzeria",
+      "avgRating": 4.4,
+      "cuisines": [
+        "Pizzas",
+        "Pastas",
+        "Italian",
+        "Fast Food",
+        "Snacks",
+        "Beverages",
+        "Desserts"
+      ],
+      "deliveryTime": "24 minutes"
+    },
+    {
+      "id": "212",
+      "name": "Lord Petrick",
+      "avgRating": 4.3,
+      "cuisines": [
+        "Burgers",
+        "American",
+        "Wrap",
+        "Combos",
+        "Desserts",
+        "Beverages",
+        "Snacks",
+        "Fast Food"
+      ],
+      "deliveryTime": "29 minutes"
+    },
+    {
+      "id": "213",
+      "name": "Barista Coffee",
+      "avgRating": 4.3,
+      "cuisines": [
+        "Beverages",
+        "Fast Food",
+        "Snacks",
+        "Biryani",
+        "Pastas",
+        "Desserts"
+      ],
+      "deliveryTime": "18 minutes"
+    },
+    {
+      "id": "214",
+      "name": "Captain Sam's Pizza",
+      "avgRating": 4.1,
+      "cuisines": [
+        "Pizzas",
+        "Italian",
+        "American",
+        "Fast Food",
+        "Pastas",
+        "Sweets",
+        "Desserts",
+        "Beverages"
+      ],
+      "deliveryTime": "23 minutes"
+    },
+    {
+      "id": "215",
+      "name": "Makhani Darbar",
+      "avgRating": 4.2,
+      "cuisines": [
+        "Biryani",
+        "North Indian",
+        "Kebabs",
+        "Mughlai",
+        "Beverages",
+        "Desserts"
+      ],
+      "deliveryTime": "23 minutes"
+    },
+    {
+      "id": "216",
+      "name": "Veg Darbar by Behrouz Biryani",
+      "avgRating": 4.6,
+      "cuisines": [
+        "Biryani",
+        "North Indian",
+        "Kebabs",
+        "Mughlai",
+        "Beverages",
+        "Desserts"
+      ],
+      "deliveryTime": "22 minutes"
+    },
+    {
+      "id": "217",
+      "name": "Crusto's - Cheese Burst Pizza By Olio",
+      "avgRating": 4.5,
+      "cuisines": [
+        "Pizzas",
+        "Pastas",
+        "Italian",
+        "Fast Food",
+        "Snacks",
+        "Beverages",
+        "Desserts"
+      ],
+      "deliveryTime": "27 minutes"
+    },
+    {
+      "id": "218",
+      "name": "Faasos Signature Wraps & Rolls",
+      "avgRating": 4.5,
+      "cuisines": [
+        "Fast Food",
+        "Snacks",
+        "North Indian",
+        "Desserts",
+        "Beverages"
+      ],
+      "deliveryTime": "24 minutes"
+    },
+    {
+      "id": "219",
+      "name": "Veg Meals By LunchBox",
+      "avgRating": 4.5,
+      "cuisines": ["Biryani", "North Indian", "Desserts", "Beverages"],
+      "deliveryTime": "27 minutes"
+    },
+    {
+      "id": "220",
+      "name": "Keventers Waffles & Ice Cream",
+      "avgRating": 4.2,
+      "cuisines": ["Ice Cream", "Desserts"],
+      "deliveryTime": "36 minutes"
+    }
+  ]
+}
